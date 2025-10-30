@@ -1,0 +1,15 @@
+import { useState } from 'react'
+import Sidebar from './components/SideBar/Sidebar.jsx'
+import Main from './components/Main/Main.jsx'
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <>
+    <Sidebar/>
+    <Main/>
+    </>
+  )
+}
+
+export default App
